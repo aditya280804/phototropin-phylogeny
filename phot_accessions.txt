@@ -1,0 +1,27 @@
+# Phototropins across the green lineage - input for Codes/phylo_pipeline.sh
+# One UniProt accession per line; text after # is ignored.
+
+# --- Chlorophyte algae ---
+Q8LPD9        # Chlamydomonas reinhardtii PHOT
+D8TV96        # Volvox carteri PHOT (UniProt calls it "ser/thr kinase"; NCBI XP_002950465)
+# Dunaliella salina is not in UniProt -> added from D_salina_PHOT.fasta with -f
+
+# --- Charophyte alga ---
+A0A1Y1HNG4    # Klebsormidium nitens PHOT
+
+# --- Bryophyte (liverwort) ---
+A0A077K8W5    # Marchantia polymorpha MpPHOT (single-copy)
+
+# --- Pteridophyte (fern) ---
+Q9MB43        # Adiantum capillus-veneris AcNPH1 (= PHOT1)
+
+# --- Gymnosperm (conifer) ---
+A0A059UJE2    # Podocarpus rubens PHOT1
+A0A059UB12    # Podocarpus rubens PHOT2
+
+# --- Angiosperms ---
+O48963        # Arabidopsis thaliana PHOT1
+P93025        # Arabidopsis thaliana PHOT2
+Q2QYY8        # Oryza sativa PHOT1A
+Q2RBR1        # Oryza sativa PHOT1B
+Q9ST27        # Oryza sativa PHOT2

@@ -1,0 +1,351 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    archlinux (AVX2, FMA3, 14 GB RAM)
+Command: iqtree3 -s /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/04_trimmed.fasta -m MFP -B 1000 -alrt 1000 -T AUTO --prefix /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree --seed 12345 -redo -quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec 15 20:43:39 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+Reading alignment file /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/04_trimmed.fasta ... Fasta format detected
+Reading fasta file: done in 0.000699043 secs using 9.012% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00191498 secs using 1056% CPU
+Alignment has 13 sequences with 907 columns, 688 distinct patterns
+548 parsimony-informative, 123 singleton sites, 236 constant sites
+                      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.59876e-05 secs using 350.2% CPU
+   1  Cr_PHOT                20.51%    passed      6.27%
+   2  Vc_VOLCADRAFT_127319   20.95%    passed     27.73%
+   3  Kn_KFL_000480260        7.50%    passed     70.94%
+   4  Mp_MpPHOT               1.87%    passed     98.85%
+   5  Ac_AcNPH1               0.99%    passed     93.32%
+   6  Pr_PHOT1                0.44%    passed     67.72%
+   7  Pr_PHOT2                0.88%    passed     99.85%
+   8  At_PHOT1                0.22%    passed     90.90%
+   9  At_PHOT2                3.31%    passed     30.29%
+  10  Os_PHOT1A               2.32%    passed     97.29%
+  11  Os_PHOT1B               2.32%    passed     97.17%
+  12  Os_PHOT2                3.86%    passed     99.19%
+  13  Ds_PHOT                22.16%    passed      9.22%
+****  TOTAL                   6.72%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 8.60691e-05 secs using 887.7% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+70 trees examined
+Threads: 1 / Time: 12.021 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -15578
+Threads: 2 / Time: 5.113 sec / Speedup: 2.351 / Efficiency: 118% / LogL: -15578
+Threads: 3 / Time: 3.934 sec / Speedup: 3.056 / Efficiency: 102% / LogL: -15578
+Threads: 4 / Time: 3.649 sec / Speedup: 3.294 / Efficiency: 82% / LogL: -15578
+Threads: 5 / Time: 3.152 sec / Speedup: 3.813 / Efficiency: 76% / LogL: -15578
+Threads: 6 / Time: 2.713 sec / Speedup: 4.430 / Efficiency: 74% / LogL: -15578
+Threads: 7 / Time: 2.685 sec / Speedup: 4.478 / Efficiency: 64% / LogL: -15578
+Threads: 8 / Time: 2.712 sec / Speedup: 4.432 / Efficiency: 55% / LogL: -15578
+Threads: 9 / Time: 2.744 sec / Speedup: 4.381 / Efficiency: 49% / LogL: -15578
+Determining AUTO threadcount: done in 38.7261 secs using 377.6% CPU
+BEST NUMBER OF THREADS: 6
+
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -14150.854
+Optimal log-likelihood: -14150.784
+Proportion of invariable sites: 0.117
+Gamma shape alpha: 0.743
+Parameters optimization took 1 rounds (0.016 sec)
+Time for fast ML tree search: 0.117 seconds
+
+NOTE: ModelFinder requires 16 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 907 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            14998.366    23  30042.731    30043.981    30153.364
+  2  LG+I          14521.368    24  29090.736    29092.096    29206.179
+  3  LG+G4         14155.160    24  28358.320    28359.680    28473.763
+  4  LG+I+G4       14150.788    25  28351.576    28353.052    28471.830
+  5  LG+R2         14229.991    25  28509.983    28511.459    28630.236
+  6  LG+R3         14166.242    27  28386.484    28388.204    28516.358
+  7  LG+R4         14141.845    29  28341.690    28343.674    28481.184
++R5 reinitialized from +R4 with factor 0.500
+  8  LG+R5         14141.890    31  28345.780    28348.047    28494.894
+ 14  LG+I+R2       14179.352    26  28410.704    28412.300    28535.768
+ 15  LG+I+R3       14151.112    28  28358.224    28360.074    28492.908
+ 16  LG+I+R4       14145.954    30  28351.909    28354.032    28496.213
+ 25  LG+F+G4       14112.451    43  28310.901    28315.286    28517.738
+ 26  LG+F+I+G4     14107.909    44  28303.817    28308.411    28515.464
+ 29  LG+F+R4       14098.449    48  28292.898    28298.381    28523.785
+ 47  WAG+G4        14186.682    24  28421.364    28422.725    28536.808
+ 48  WAG+I+G4      14180.162    25  28410.325    28411.801    28530.579
+ 51  WAG+R4        14172.627    29  28403.254    28405.238    28542.748
+ 69  WAG+F+G4      14158.565    43  28403.130    28407.515    28609.967
+ 70  WAG+F+I+G4    14152.464    44  28392.928    28397.522    28604.574
+ 73  WAG+F+R4      14144.862    48  28385.724    28391.207    28616.611
+ 91  JTT+G4        14187.677    24  28423.353    28424.714    28538.796
+ 92  JTT+I+G4      14182.553    25  28415.106    28416.581    28535.359
+ 95  JTT+R4        14178.864    29  28415.727    28417.711    28555.221
+113  JTT+F+G4      14165.853    43  28417.707    28422.091    28624.543
+114  JTT+F+I+G4    14160.689    44  28409.378    28413.972    28621.025
+117  JTT+F+R4      14156.809    48  28409.619    28415.101    28640.505
+135  Q.PFAM+G4     14143.957    24  28335.915    28337.276    28451.358
+136  Q.PFAM+I+G4   14139.903    25  28329.806    28331.282    28450.060
+139  Q.PFAM+R4     14131.762    29  28321.525    28323.509    28461.019
+157  Q.PFAM+F+G4   14115.326    43  28316.653    28321.037    28523.489
+158  Q.PFAM+F+I+G4 14111.163    44  28310.326    28314.920    28521.973
+161  Q.PFAM+F+R4   14102.271    48  28300.541    28306.024    28531.428
+179  Q.BIRD+G4     14349.810    24  28747.619    28748.980    28863.062
+180  Q.BIRD+I+G4   14346.073    25  28742.146    28743.622    28862.400
+183  Q.BIRD+R4     14344.562    29  28747.124    28749.108    28886.618
+201  Q.BIRD+F+G4   14334.639    43  28755.277    28759.662    28962.113
+202  Q.BIRD+F+I+G4 14330.818    44  28749.636    28754.230    28961.283
+205  Q.BIRD+F+R4   14328.265    48  28752.530    28758.013    28983.417
+223  Q.MAMMAL+G4   14282.865    24  28613.731    28615.091    28729.174
+224  Q.MAMMAL+I+G4 14278.814    25  28607.627    28609.103    28727.881
+227  Q.MAMMAL+R4   14276.207    29  28610.415    28612.399    28749.909
+245  Q.MAMMAL+F+G4 14273.066    43  28632.131    28636.516    28838.968
+246  Q.MAMMAL+F+I+G4 14269.058    44  28626.116    28630.710    28837.763
+249  Q.MAMMAL+F+R4 14265.720    48  28627.440    28632.922    28858.326
+267  Q.INSECT+G4   14171.964    24  28391.927    28393.288    28507.371
+268  Q.INSECT+I+G4 14168.157    25  28386.313    28387.789    28506.567
+271  Q.INSECT+R4   14164.968    29  28387.937    28389.921    28527.431
+289  Q.INSECT+F+G4 14098.514    43  28283.028    28287.412    28489.864
+290  Q.INSECT+F+I+G4 14094.338    44  28276.675    28281.269    28488.321
+293  Q.INSECT+F+R4 14090.305    48  28276.611    28282.093    28507.498
+311  Q.PLANT+G4    14187.383    24  28422.766    28424.127    28538.210
+312  Q.PLANT+I+G4  14183.583    25  28417.166    28418.642    28537.420
+315  Q.PLANT+R4    14179.789    29  28417.577    28419.561    28557.071
+333  Q.PLANT+F+G4  14168.948    43  28423.895    28428.280    28630.731
+334  Q.PLANT+F+I+G4 14164.975    44  28417.950    28422.544    28629.596
+337  Q.PLANT+F+R4  14160.074    48  28416.149    28421.631    28647.036
+355  Q.YEAST+G4    14182.835    24  28413.669    28415.030    28529.113
+356  Q.YEAST+I+G4  14179.183    25  28408.366    28409.842    28528.620
+359  Q.YEAST+R4    14174.777    29  28407.553    28409.537    28547.048
+377  Q.YEAST+F+G4  14090.433    43  28266.866    28271.251    28473.702
+378  Q.YEAST+F+I+G4 14086.507    44  28261.015    28265.609    28472.661
+381  Q.YEAST+F+R4  14080.763    48  28257.526    28263.009    28488.413
+399  JTTDCMUT+G4   14188.111    24  28424.222    28425.582    28539.665
+400  JTTDCMUT+I+G4 14183.021    25  28416.043    28417.518    28536.296
+403  JTTDCMUT+R4   14179.179    29  28416.358    28418.342    28555.852
+421  JTTDCMUT+F+G4 14165.829    43  28417.658    28422.043    28624.494
+422  JTTDCMUT+F+I+G4 14160.760    44  28409.520    28414.114    28621.166
+425  JTTDCMUT+F+R4 14156.834    48  28409.667    28415.150    28640.554
+443  DCMUT+G4      14239.263    24  28526.525    28527.886    28641.969
+444  DCMUT+I+G4    14232.145    25  28514.290    28515.766    28634.544
+447  DCMUT+R4      14226.242    29  28510.483    28512.467    28649.977
+465  DCMUT+F+G4    14176.255    43  28438.511    28442.895    28645.347
+466  DCMUT+F+I+G4  14169.746    44  28427.493    28432.087    28639.139
+469  DCMUT+F+R4    14163.161    48  28422.322    28427.804    28653.209
+487  VT+G4         14211.112    24  28470.224    28471.584    28585.667
+488  VT+I+G4       14205.162    25  28460.325    28461.800    28580.578
+491  VT+R4         14200.002    29  28458.004    28459.988    28597.498
+509  VT+F+G4       14187.928    43  28461.856    28466.241    28668.692
+510  VT+F+I+G4     14181.745    44  28451.491    28456.084    28663.137
+513  VT+F+R4       14176.598    48  28449.196    28454.678    28680.082
+531  PMB+G4        14344.215    24  28736.431    28737.791    28851.874
+532  PMB+I+G4      14338.726    25  28727.451    28728.927    28847.705
+535  PMB+R4        14333.070    29  28724.140    28726.124    28863.634
+553  PMB+F+G4      14274.266    43  28634.533    28638.917    28841.369
+554  PMB+F+I+G4    14268.453    44  28624.906    28629.500    28836.553
+557  PMB+F+R4      14263.050    48  28622.101    28627.583    28852.987
+575  BLOSUM62+G4   14341.530    24  28731.060    28732.421    28846.504
+576  BLOSUM62+I+G4 14336.408    25  28722.815    28724.291    28843.069
+579  BLOSUM62+R4   14330.174    29  28718.348    28720.332    28857.842
+597  BLOSUM62+F+G4 14259.418    43  28604.835    28609.220    28811.672
+598  BLOSUM62+F+I+G4 14253.863    44  28595.727    28600.321    28807.373
+601  BLOSUM62+F+R4 14248.017    48  28592.034    28597.517    28822.921
+619  DAYHOFF+G4    14238.736    24  28525.472    28526.833    28640.915
+620  DAYHOFF+I+G4  14231.472    25  28512.945    28514.420    28633.198
+623  DAYHOFF+R4    14226.401    29  28510.802    28512.786    28650.296
+641  DAYHOFF+F+G4  14175.787    43  28437.573    28441.958    28644.410
+642  DAYHOFF+F+I+G4 14169.200    44  28426.399    28430.993    28638.046
+645  DAYHOFF+F+R4  14163.329    48  28422.658    28428.141    28653.545
+663  MTREV+G4      15117.282    24  30282.565    30283.925    30398.008
+664  MTREV+I+G4    15115.111    25  30280.222    30281.698    30400.476
+667  MTREV+R4      15110.180    29  30278.360    30280.344    30417.854
+685  MTREV+F+G4    14388.102    43  28862.205    28866.589    29069.041
+686  MTREV+F+I+G4  14384.001    44  28856.002    28860.596    29067.648
+689  MTREV+F+R4    14376.004    48  28848.008    28853.491    29078.895
+707  MTART+G4      15188.152    24  30424.304    30425.665    30539.748
+708  MTART+I+G4    15186.660    25  30423.320    30424.796    30543.574
+711  MTART+R4      15178.259    29  30414.518    30416.502    30554.012
+729  MTART+F+G4    14411.907    43  28909.813    28914.198    29116.649
+730  MTART+F+I+G4  14409.953    44  28907.906    28912.500    29119.553
+733  MTART+F+R4    14399.704    48  28895.408    28900.891    29126.295
+751  MTZOA+G4      14880.731    24  29809.462    29810.822    29924.905
+752  MTZOA+I+G4    14879.932    25  29809.864    29811.340    29930.118
+755  MTZOA+R4      14872.650    29  29803.300    29805.284    29942.794
+773  MTZOA+F+G4    14301.980    43  28689.960    28694.345    28896.796
+774  MTZOA+F+I+G4  14299.364    44  28686.728    28691.322    28898.375
+777  MTZOA+F+R4    14287.230    48  28670.461    28675.943    28901.348
+795  MTMET+G4      15131.186    24  30310.372    30311.733    30425.816
+796  MTMET+I+G4    15130.438    25  30310.876    30312.352    30431.130
+799  MTMET+R4      15126.575    29  30311.150    30313.134    30450.644
+817  MTMET+F+G4    14334.429    43  28754.859    28759.244    28961.695
+818  MTMET+F+I+G4  14331.109    44  28750.219    28754.813    28961.865
+821  MTMET+F+R4    14322.998    48  28741.996    28747.479    28972.883
+839  MTVER+G4      15231.967    24  30511.935    30513.295    30627.378
+840  MTVER+I+G4    15232.326    25  30514.652    30516.128    30634.906
+843  MTVER+R4      15228.979    29  30515.959    30517.943    30655.453
+861  MTVER+F+G4    14513.868    43  29113.736    29118.121    29320.572
+862  MTVER+F+I+G4  14510.322    44  29108.644    29113.237    29320.290
+865  MTVER+F+R4    14503.333    48  29102.665    29108.148    29333.552
+883  MTINV+G4      15238.159    24  30524.318    30525.678    30639.761
+884  MTINV+I+G4    15236.523    25  30523.047    30524.522    30643.300
+887  MTINV+R4      15232.197    29  30522.394    30524.378    30661.888
+905  MTINV+F+G4    14255.356    43  28596.712    28601.097    28803.548
+906  MTINV+F+I+G4  14252.167    44  28592.335    28596.929    28803.981
+909  MTINV+F+R4    14244.206    48  28584.411    28589.894    28815.298
+927  MTMAM+G4      15357.023    24  30762.045    30763.406    30877.489
+928  MTMAM+I+G4    15357.567    25  30765.133    30766.609    30885.387
+931  MTMAM+R4      15354.777    29  30767.554    30769.538    30907.048
+949  MTMAM+F+G4    14586.538    43  29259.076    29263.460    29465.912
+950  MTMAM+F+I+G4  14582.964    44  29253.929    29258.523    29465.575
+953  MTMAM+F+R4    14572.991    48  29241.982    29247.464    29472.869
+971  FLAVI+G4      14658.683    24  29365.365    29366.726    29480.809
+972  FLAVI+I+G4    14656.360    25  29362.719    29364.195    29482.973
+975  FLAVI+R4      14652.392    29  29362.784    29364.768    29502.278
+993  FLAVI+F+G4    14563.027    43  29212.055    29216.439    29418.891
+994  FLAVI+F+I+G4  14560.061    44  29208.121    29212.715    29419.768
+997  FLAVI+F+R4    14554.169    48  29204.337    29209.820    29435.224
+1015  HIVB+G4       14456.467    24  28960.933    28962.294    29076.377
+1016  HIVB+I+G4     14450.934    25  28951.868    28953.344    29072.122
+1019  HIVB+R4       14449.507    29  28957.013    28958.997    29096.507
+1037  HIVB+F+G4     14346.144    43  28778.288    28782.673    28985.124
+1038  HIVB+F+I+G4   14340.388    44  28768.776    28773.370    28980.423
+1041  HIVB+F+R4     14338.432    48  28772.865    28778.347    29003.751
+1059  HIVW+G4       15045.554    24  30139.108    30140.469    30254.552
+1060  HIVW+I+G4     15039.167    25  30128.335    30129.811    30248.589
+1063  HIVW+R4       15031.819    29  30121.638    30123.622    30261.132
+1081  HIVW+F+G4     14702.394    43  29490.787    29495.172    29697.623
+1082  HIVW+F+I+G4   14696.166    44  29480.333    29484.927    29691.979
+1085  HIVW+F+R4     14690.417    48  29476.834    29482.316    29707.721
+1103  FLU+G4        14453.893    24  28955.786    28957.147    29071.230
+1104  FLU+I+G4      14450.265    25  28950.529    28952.005    29070.783
+1107  FLU+R4        14444.556    29  28947.112    28949.096    29086.606
+1125  FLU+F+G4      14307.550    43  28701.100    28705.485    28907.936
+1126  FLU+F+I+G4    14303.985    44  28695.969    28700.563    28907.616
+1129  FLU+F+R4      14297.911    48  28691.822    28697.304    28922.709
+1147  RTREV+G4      14268.104    24  28584.209    28585.569    28699.652
+1148  RTREV+I+G4    14263.106    25  28576.212    28577.688    28696.466
+1151  RTREV+R4      14252.502    29  28563.004    28564.988    28702.498
+1169  RTREV+F+G4    14141.221    43  28368.442    28372.826    28575.278
+1170  RTREV+F+I+G4  14136.748    44  28361.497    28366.091    28573.143
+1173  RTREV+F+R4    14127.561    48  28351.123    28356.605    28582.009
+1191  CPREV+G4      14315.520    24  28679.041    28680.401    28794.484
+1192  CPREV+I+G4    14311.178    25  28672.356    28673.831    28792.609
+1195  CPREV+R4      14302.454    29  28662.908    28664.892    28802.402
+1213  CPREV+F+G4    14244.488    43  28574.976    28579.361    28781.812
+1214  CPREV+F+I+G4  14240.729    44  28569.458    28574.052    28781.105
+1217  CPREV+F+R4    14230.192    48  28556.384    28561.867    28787.271
+Akaike Information Criterion:           Q.YEAST+F+R4
+Corrected Akaike Information Criterion: Q.YEAST+F+R4
+Bayesian Information Criterion:         Q.PFAM+I+G4
+Best-fit model: Q.PFAM+I+G4 chosen according to BIC
+
+All model information printed to /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.model.gz
+CPU time for ModelFinder: 232.073 seconds (0h:3m:52s)
+Wall-clock time for ModelFinder: 53.075 seconds (0h:0m:53s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 8 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 0.756 / Estimate: 0.000, 0.556 / LogL: -14143.961
+Init pinv, alpha: 0.029, 0.756 / Estimate: 0.034, 0.603 / LogL: -14142.184
+Init pinv, alpha: 0.058, 0.756 / Estimate: 0.066, 0.655 / LogL: -14140.829
+Init pinv, alpha: 0.087, 0.756 / Estimate: 0.094, 0.709 / LogL: -14140.061
+Init pinv, alpha: 0.116, 0.756 / Estimate: 0.117, 0.762 / LogL: -14139.871
+Init pinv, alpha: 0.145, 0.756 / Estimate: 0.135, 0.808 / LogL: -14140.098
+Init pinv, alpha: 0.173, 0.756 / Estimate: 0.135, 0.809 / LogL: -14140.109
+Init pinv, alpha: 0.202, 0.756 / Estimate: 0.133, 0.803 / LogL: -14140.061
+Init pinv, alpha: 0.231, 0.756 / Estimate: 0.135, 0.808 / LogL: -14140.097
+Init pinv, alpha: 0.260, 0.756 / Estimate: 0.133, 0.803 / LogL: -14140.057
+Optimal pinv,alpha: 0.117, 0.762 / LogL: -14139.871
+
+Parameters optimization took 0.888 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.013015 secs using 135.7% CPU
+Computing ML distances took 0.013116 sec (of wall-clock time) 0.018151 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 3.50475e-05 secs
+Constructing RapidNJ tree: done in 0.000163078 secs using 270.4% CPU
+Computing RapidNJ tree took 0.000456 sec (of wall-clock time) 0.000524 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -14171.112
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.127 second
+Computing log-likelihood of 97 initial trees ... 0.452 seconds
+Current best score: -14139.871
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -14139.869
+Iteration 10 / LogL: -14140.749 / Time: 0h:0m:55s
+Iteration 20 / LogL: -14142.578 / Time: 0h:0m:55s
+Finish initializing candidate tree set (1)
+Current best tree score: -14139.869 / CPU time: 1.722
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -14139.869
+Iteration 30 / LogL: -14140.705 / Time: 0h:0m:56s (0h:0m:8s left)
+Iteration 40 / LogL: -14140.732 / Time: 0h:0m:57s (0h:0m:6s left)
+Iteration 50 / LogL: -14140.872 / Time: 0h:0m:57s (0h:0m:5s left)
+Log-likelihood cutoff on original alignment: -14178.883
+Iteration 60 / LogL: -14163.907 / Time: 0h:0m:58s (0h:0m:3s left)
+Iteration 70 / LogL: -14164.738 / Time: 0h:0m:59s (0h:0m:2s left)
+Iteration 80 / LogL: -14164.345 / Time: 0h:0m:59s (0h:0m:1s left)
+Iteration 90 / LogL: -14142.670 / Time: 0h:1m:0s (0h:0m:0s left)
+Iteration 100 / LogL: -14140.983 / Time: 0h:1m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -14179.565
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:1m:1s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -14139.869
+Optimal log-likelihood: -14139.868
+Proportion of invariable sites: 0.116
+Gamma shape alpha: 0.760
+Parameters optimization took 1 rounds (0.012 sec)
+BEST SCORE FOUND : -14139.868
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.040 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.splits.nex
+Total tree length: 6.707
+
+Total number of iterations: 102
+CPU time used for tree search: 45.158 sec (0h:0m:45s)
+Wall-clock time used for tree search: 7.594 sec (0h:0m:7s)
+Total CPU time used: 283.345 sec (0h:4m:43s)
+Total wall-clock time used: 61.716 sec (0h:1m:1s)
+
+Computing bootstrap consensus tree...
+Reading input file /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.splits.nex...
+13 taxa and 52 splits.
+Consensus tree written to /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.contree
+Reading input trees file /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.contree
+Log-likelihood of consensus tree: -14139.868
+
+Analysis results written to: 
+  IQ-TREE report:                /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.iqtree
+  Maximum-likelihood tree:       /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.treefile
+  Likelihood distances:          /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.splits.nex
+  Consensus tree:                /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.contree
+  Screen log file:               /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.log
+
+Date and Time: Tue Dec 15 20:44:41 2026

@@ -1,0 +1,50 @@
+Output directory: /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15
+
+==> Fetching sequences from UniProt
+  Q8LPD9      ok
+  D8TV96      ok
+  A0A1Y1HNG4  ok
+  A0A077K8W5  ok
+  Q9MB43      ok
+  A0A059UJE2  ok
+  A0A059UB12  ok
+  O48963      ok
+  P93025      ok
+  Q2QYY8      ok
+  Q2RBR1      ok
+  Q9ST27      ok
+
+==> Appending D_salina_PHOT.fasta
+
+==> Cleaning headers
+  Cr_PHOT
+  Vc_VOLCADRAFT_127319
+  Kn_KFL_000480260
+  Mp_MpPHOT
+  Ac_AcNPH1
+  Pr_PHOT1
+  Pr_PHOT2
+  At_PHOT1
+  At_PHOT2
+  Os_PHOT1A
+  Os_PHOT1B
+  Os_PHOT2
+  Ds_PHOT
+
+==> Aligning 13 sequences with MAFFT L-INS-i
+
+==> Trimming with trimAl -automated1
+  columns: 1236 -> 907
+
+==> Building ML tree with IQ-TREE (ModelFinder + 1000 ultrafast bootstraps + SH-aLRT)
+
+==> Done
+  Sequences         : 13
+  Alignment length  : 1236 (trimmed: 907)
+  Best-fit model    : Q.PFAM+I+G4
+  Tree (Newick)     : /home/aditya/Work/Suneel_optogenetics/Results/phylo_phot_accessions_2026-12-15/05_tree.treefile
+  Support labels    : SH-aLRT / UFBoot  (trust a branch if >= 80 / >= 95)
+
+Your checks:
+  [ ] open 04_trim_report.html - any sequence that is mostly gaps or misaligned?
+  [ ] open 05_tree.treefile in iTOL or FigTree and root it on your outgroup

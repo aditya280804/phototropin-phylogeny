@@ -1,0 +1,12 @@
+# Only code and the phylogeny analysis are tracked; everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/Codes/
+!/phot_accessions.txt
+!/D_salina_PHOT.fasta
+!/Results/
+/Results/*
+!/Results/phylo_phot_accessions_2026-12-15/
+.Rhistory
+*.ckp.gz
