@@ -1,8 +1,13 @@
-# Only code and the phylogeny analysis are tracked; everything else stays local.
+# Only the evolutionary/structural analysis code and results are tracked; everything else stays local.
 /*
 !/.gitignore
 !/README.md
 !/Codes/
+/Codes/*
+!/Codes/phylo_pipeline.sh
+!/Codes/compare_taxonomy.R
+!/Codes/full_fasta_to_domain_fastas.R
+!/Codes/Clustal_heatmap.R
 !/phot_accessions.txt
 !/D_salina_PHOT.fasta
 !/Results/

@@ -1,7 +1,7 @@
-# Suneel optogenetics: analysis code
+# Phototropin evolutionary and structural analysis
 
-Analysis scripts for a project on cilia signalling and optogenetics, including a
-phylogeny of phototropin (PHOT) blue-light receptors across the green lineage.
+Evolutionary and structural analysis of a project on cilia signalling and optogenetics:
+the phylogeny of phototropin (PHOT) blue-light receptors across the green lineage.
 
 > **Written by Claude Code.** All code in this repository was written by
 > [Claude Code](https://claude.com/claude-code) (Anthropic's AI coding assistant).
@@ -30,12 +30,7 @@ Key outputs: `05_tree.treefile` (ML tree, SH-aLRT/UFBoot support),
 `PHOT_13orgs_tree.svg/.pdf` (rooted between chlorophytes and streptophytes),
 `06_taxonomy_comparison.svg/.pdf` (gene tree beside the NCBI taxonomy).
 
-## Other scripts (`Codes/`)
+## Domain-level analysis (`Codes/`)
 
-- `CCLE_cilia_correlations.R`, `TCGA_cilia_correlations.R`, `GSE277557_cilia_correlations.R`:
-  cilia gene-set (ssGSEA) scores in cancer cell lines, tumours and a GEO dataset
-- `HEK293T_starvation_dataset.R`, `IMCD3_starvation_dataset.R`: serum-starvation expression datasets
-- `qrtpcr_analysis.R`: ΔΔCt analysis of QuantStudio qPCR exports
-- `full_fasta_to_domain_fastas.R`, `Clustal_heatmap.R`: phototropin domain splitting and identity heatmaps
-
-Some scripts contain absolute paths to input files; change them before running.
+- `full_fasta_to_domain_fastas.R`: splits the phototropin FASTA into N-terminal, LOV1, linker, LOV2 and kinase (STK) regions
+- `Clustal_heatmap.R`: heatmap of a Clustal Omega percent-identity matrix
